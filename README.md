@@ -1,23 +1,14 @@
-# Cùng con lớn lên — Sổ tay gia đình
+# Chiyen — Cùng con lớn lên
 
-Website tĩnh bằng HTML, CSS và JavaScript thuần. Không cần framework, backend hay cài đặt package.
-
-## Chạy thử
-Mở `index.html` trực tiếp bằng trình duyệt.
+Website tĩnh gồm `index.html`, `styles.css`, `script.js`.
 
 ## Đưa lên GitHub Pages
-1. Tạo một repository GitHub mới, ví dụ `cung-con-lon-len`.
-2. Upload toàn bộ file trong thư mục này lên nhánh `main`.
-3. Vào **Settings → Pages**.
-4. Ở **Build and deployment**, chọn **Deploy from a branch**.
-5. Chọn branch `main`, folder `/ (root)`, nhấn **Save**.
-6. Sau khi GitHub Pages deploy xong, website sẽ có địa chỉ dạng `https://TEN-TAI-KHOAN.github.io/cung-con-lon-len/`.
+1. Giải nén ZIP.
+2. Upload và ghi đè ba file trên vào thư mục gốc repository.
+3. Commit changes.
+4. Trong GitHub: Settings → Pages → Deploy from a branch → `main` → `/(root)`.
 
-Nếu muốn dùng làm trang chủ tài khoản, có thể đặt tên repository là `TEN-TAI-KHOAN.github.io`.
-
-## Chỉnh sửa nội dung
-- Nội dung và cấu trúc: `index.html`
-- Màu sắc, bố cục, responsive: `styles.css`
-- Menu và checklist: `script.js`
-
-Checklist quan sát được lưu trong localStorage của trình duyệt hiện tại, không đồng bộ giữa thiết bị của hai vợ chồng. Google Fonts cần internet; nếu muốn chạy hoàn toàn offline, bỏ dòng `@import` trong `styles.css`.
+## Ghi chú
+- Nội dung được trình bày lại đầy đủ theo tài liệu gốc; các cách diễn đạt liên quan đến hệ tư tưởng/tôn giáo đã được chuyển sang ngôn ngữ giáo dục trung tính, giữ ý nghĩa cốt lõi.
+- Font Be Vietnam Pro được tải từ Google Fonts; nếu không có Internet, trình duyệt dùng font dự phòng.
+- Website không dùng framework hay thư viện JavaScript bên ngoài.

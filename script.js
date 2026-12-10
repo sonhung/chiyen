@@ -1,19 +1,15 @@
-const toggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".nav");
-toggle?.addEventListener("click", () => {
-  const isOpen = nav.classList.toggle("open");
-  toggle.setAttribute("aria-expanded", String(isOpen));
+const toggle = document.getElementById('menuToggle');
+const nav = document.getElementById('siteNav');
+toggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(open));
 });
-document.querySelectorAll(".nav a").forEach(link => link.addEventListener("click", () => {
-  nav.classList.remove("open");
-  toggle?.setAttribute("aria-expanded", "false");
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  toggle.setAttribute('aria-expanded', 'false');
 }));
-document.getElementById("year").textContent = new Date().getFullYear();
-
-// Checklist state is stored only in this browser/device.
-const checks = [...document.querySelectorAll('.check-list input[type="checkbox"]')];
-checks.forEach((item, index) => {
-  const key = `family-observation-${index}`;
-  item.checked = localStorage.getItem(key) === "true";
-  item.addEventListener("change", () => localStorage.setItem(key, String(item.checked)));
-});
+const topButton = document.getElementById('backToTop');
+window.addEventListener('scroll', () => {
+  topButton.classList.toggle('visible', window.scrollY > 500);
+}, { passive: true });
+topButton.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
